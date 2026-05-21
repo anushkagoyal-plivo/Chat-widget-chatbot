@@ -12,12 +12,12 @@ export default function PlivoChat() {
     // Plivo widget configuration
     window.__C_CHAT_CONFIG = {
       appInfo: {
-        appId: "ec44eb38-ff3b-4469-8125-82b9e8c8b93b",
-        appKey:
-          "7ae9932e7d2fda8a812509c6be3b38f67d98ded0497571c502fe4c69f970d784",
-        region: "ap-south-1",
-        device: "web",
+      appId: '286f9203-e6d4-4e7d-aa14-b869cb418284',
+      appKey: '48e702f207154a15e56fecd20c82c3ff2cfcfec6ba155a33f6e9e4e65d58ebea',
+      region: 'ap-south-1',
+      device: 'web'
       },
+      
     };
 
     // Inject the widget script (mirrors Plivo's snippet)
